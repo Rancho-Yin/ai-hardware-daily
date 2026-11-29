@@ -1,0 +1,34 @@
+【一句话总览】
+AI硬件进入产品化阶段：更看重能效、供应链与落地场景。
+
+🤖 AI硬件日报｜2026-11-29（抓取 2026-11-28）
+
+🌍 全球
+1. 【其他】 Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang
+https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang
+2. 【芯片/算力】 Caveman repurposes old mining rig for local AI, pools 72GB VRAM across mismatched GPUs
+https://www.tomshardware.com/tech-industry/artificial-intelligence/caveman-repurposes-old-mining-rig-for-local-ai-pools-72gb-vram-across-mismatched-gpus-pcie-x1-slot-hits-just-10-percent-load-while-running-a-120b-model
+3. 【其他】 FCC approves Elon Musk’s 1-million-satellite 'Starmind' orbital data center plan
+https://www.tomshardware.com/tech-industry/space/fcc-approves-elon-musks-1-million-satellite-starmind-orbital-data-center-plan-first-747-sized-compute-unit-due-by-2033-despite-kessler-syndrome-fears
+4. 【其他】 AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds
+https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster
+5. 【其他】 Hair dye that turns your head into a brain-computer interface
+https://www.tomshardware.com/peripherals/wearable-tech/hair-dye-that-turns-your-head-into-a-brain-computer-interface-ehair-coats-strands-in-conductive-polymers-to-amplify-eeg-signals-without-surgery
+6. 【其他】 Thermaltake’s budget RTX 5060 Ti gaming desktops are as little as $1,299
+https://www.tomshardware.com/desktops/gaming-pcs/thermaltakes-budget-rtx-5060-ti-gaming-desktops-are-as-little-as-usd1-299-choose-between-ddr4-and-ddr5-configurations-with-up-to-usd100-off
+
+🇨🇳 中国
+1. 【其他】 图书作者指控英伟达做种盗版电子书
+https://www.solidot.org/story?sid=86020
+2. 【其他】 华为星芒刘赫回应 OSTA O1 Pro 首销 3 天激活量约 4700 台：呵呵，不予置评
+https://www.ithome.com/1/034/026.htm
+3. 【其他】 前沿 AI 实验室可能找到了 RSA 的弱点
+https://www.solidot.org/story?sid=86019
+4. 【其他】 韩国总理韩成淑敦促三星、SK 海力士扩大招聘，提供更多实习与实操机会
+https://www.ithome.com/1/034/020.htm
+5. 【其他】 【视频】风云概念车 AURA 首次亮相，理工男奇瑞风云开始聊审美
+https://www.ithome.com/1/034/019.htm
+6. 【终端/边缘】 能在PC上启动的 Lisp machine 仅 7KB 还带个打方块
+https://www.solidot.org/story?sid=86018
+
+📌 说明：本日报为 RSS+关键词筛选（半自动）。
