@@ -1,0 +1,26 @@
+【一句话总览】
+AI硬件进入产品化阶段：更看重能效、供应链与落地场景。
+
+🤖 AI硬件日报｜2026-11-30（抓取 2026-11-29）
+
+🌍 全球
+1. 【其他】 Melting RTX 5090 cable sets off user’s air quality monitor alarm due to ‘hazardous airborne particles’
+https://www.tomshardware.com/pc-components/gpus/melting-rtx-5090-cable-sets-off-users-air-quality-monitor-alarm-due-to-hazardous-airborne-particles-alarm-came-too-late-to-save-the-gpu-but-potentially-prevented-a-house-fire
+2. 【其他】 Iran reportedly used Starlink to attack U.S. forces with drones in the Middle East
+https://www.tomshardware.com/service-providers/network-providers/iran-reportedly-used-starlink-to-attack-u-s-forces-with-drones-in-the-middle-east-analysts-say-washington-hesitant-on-geo-blocking-country-due-to-dissident-use
+3. 【芯片/算力】 Bilibili creator proves Gigabyte GPU RGB effects cause gaming performance drops
+https://www.tomshardware.com/pc-components/gpu-drivers/bilibili-creator-proves-gigabyte-gpu-rgb-effects-cause-gaming-performance-drops-gigabyte-china-allegedly-told-investigators-it-fired-the-entire-gcc-team
+4. 【其他】 AI data centers are moving into downtown skyscrapers
+https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-are-moving-into-downtown-skyscrapers-developers-propose-11-to-13-story-urban-towers-despite-heavy-floor-retrofits-and-electrical-grid-strain
+5. 【机器人】 Fire-suited robot dog withstood 1,832 Fahrenheit blaze in tests
+https://www.tomshardware.com/tech-industry/robotics/fire-suited-robot-dog-withstood-1-832-fahrenheit-blaze-in-tests-operated-for-10-minutes-in-the-extreme-heat-without-damage-lightweight-6mm-material-will-soon-be-tested-for-human-firefighters
+6. 【其他】 Flood of AI-coded games cancels this year’s Atari Homebrew Awards
+https://www.tomshardware.com/video-games/retro-gaming/flood-of-ai-coded-games-cancels-this-years-atari-homebrew-awards-some-developers-were-pumping-out-multiple-games-a-week-and-theres-no-reliable-way-to-separate-human-from-ai
+
+🇨🇳 中国
+1. 【其他】 天文学家在月球表面下发现巨大隧道证据
+https://www.solidot.org/story?sid=86022
+2. 【其他】 逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持
+https://www.solidot.org/story?sid=86021
+
+📌 说明：本日报为 RSS+关键词筛选（半自动）。
