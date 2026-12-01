@@ -1,0 +1,34 @@
+【一句话总览】
+AI硬件进入产品化阶段：更看重能效、供应链与落地场景。
+
+🤖 AI硬件日报｜2026-12-01（抓取 2026-11-30）
+
+🌍 全球
+1. 【其他】 Best Cyber Monday gaming chair deals 2026
+https://www.tomshardware.com/peripherals/gaming-chairs/best-gaming-chair-deals-2026-discounts-sale
+2. 【其他】 Best Cyber Monday Wi-Fi router deals 2026
+https://www.tomshardware.com/networking/routers/best-wi-fi-router-deals-2026-wifi-7-6-6e-mesh
+3. 【终端/边缘】 Best Cyber Monday gaming laptop PC deals 2026
+https://www.tomshardware.com/laptops/gaming-laptops/best-gaming-laptop-deals-rtx-5090-5080-5060
+4. 【终端/边缘】 Get a powerful gaming laptop, as MSI Stealth 16 AI+ drops 15%
+https://www.tomshardware.com/laptops/gaming-laptops/get-a-powerful-gaming-laptop-as-msi-stealth-16-ai-drops-15-percent-sleek-system-has-an-intel-core-ultra-9-and-nvidia-rtx-5070-ti
+5. 【终端/边缘】 Best Cyber Monday Gaming PC Deals 2026
+https://www.tomshardware.com/desktops/gaming-pcs/best-cyber-monday-gaming-pc-deals-2026-prebuilts
+6. 【其他】 The price has dropped again on this RTX 5090 and Ryzen 9 9950X3D, now $1,650 off
+https://www.tomshardware.com/desktops/gaming-pcs/the-price-has-dropped-again-on-this-rtx-5090-and-ryzen-9-9950x3d-now-usd1-650-off-ibuypowers-prebuilt-gaming-pc-with-4tb-ssd-and-32gb-ram-gets-a-massive-price-cut
+
+🇨🇳 中国
+1. 【其他】 Signal 将阻止 AI 助手通过屏幕读取消息
+https://www.solidot.org/story?sid=86033
+2. 【其他】 新百伦日本逾 370 万客户信息泄露
+https://www.solidot.org/story?sid=86030
+3. 【其他】 微软将弃用其 Telnet 应用
+https://www.solidot.org/story?sid=86028
+4. 【其他】 RuneScape 用户密码泄露
+https://www.solidot.org/story?sid=86027
+5. 【其他】 全世界 20 年内净减少 1.77 亿公顷天然林
+https://www.solidot.org/story?sid=86026
+6. 【其他】 B 站网友发现技嘉应用导致游戏性能下降，技嘉已解雇开发团队
+https://www.solidot.org/story?sid=86025
+
+📌 说明：本日报为 RSS+关键词筛选（半自动）。
