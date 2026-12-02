@@ -1,0 +1,34 @@
+【一句话总览】
+AI硬件进入产品化阶段：更看重能效、供应链与落地场景。
+
+🤖 AI硬件日报｜2026-12-03（抓取 2026-12-02）
+
+🌍 全球
+1. 【其他】 The latest deals on iPads have erased their price increases
+https://www.theverge.com/gadgets/1048676/ipad-pro-air-mini-deal-sale-apple
+2. 【其他】 Algoriddim djay Pro’s TrackSense takes the guesswork out of DJing
+https://www.theverge.com/tech/1048649/algoriddim-djay-pro-6-tracksense-ai
+3. 【其他】 Epic Games brings Fortnite to Linux, but not SteamOS
+https://www.theverge.com/tech/1048679/epic-games-fortnite-linux-proton-anti-cheat
+4. 【其他】 The tech that defined 2026, according to Verge Staff
+https://www.theverge.com/video/1048541/the-tech-that-defined-2026-according-to-verge-staff
+5. 【其他】 Vibe-coded AI project brings native Corsair iCUE Link RGB support to Fan Control
+https://www.tomshardware.com/pc-components/case-fans/vibe-coded-ai-project-brings-native-corsair-icue-link-rgb-support-to-fan-control-no-background-apps-required-unifies-corsair-cooling-and-rgb-management
+6. 【其他】 OpenAI just dropped the cost of Dots by $80 a month
+https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign
+
+🇨🇳 中国
+1. 【其他】 男子与 Claude 聊天时扬言要炸毁 Anthropic 总部，FBI 跨国通知韩国警方出动
+https://www.ithome.com/1/036/048.htm
+2. 【其他】 华为余承东重申：鸿蒙生态建设是一场没有终点的马拉松
+https://www.ithome.com/1/036/047.htm
+3. 【其他】 欧盟 AI 脱衣禁令今日起生效，违规最高罚款 3500 万欧元或年营业额的 7%
+https://www.ithome.com/1/036/046.htm
+4. 【其他】 OpenAI 宣布 ChatGPT 支持查找电影、演唱会等线下活动，还可绕过经销商直接购买礼品卡
+https://www.ithome.com/1/036/042.htm
+5. 【其他】 余承东透露 2019 年遭遇制裁后，华为海外安卓和国内 Windows 使用都受到限制
+https://www.ithome.com/1/036/039.htm
+6. 【机器人】 我国拟制定标准规范人形机器人伦理设计要求：开机持续提示机器人身份、限制过度情感陪伴等
+https://www.ithome.com/1/036/037.htm
+
+📌 说明：本日报为 RSS+关键词筛选（半自动）。
