@@ -1,0 +1,34 @@
+【一句话总览】
+AI硬件进入产品化阶段：更看重能效、供应链与落地场景。
+
+🤖 AI硬件日报｜2026-12-04（抓取 2026-12-03）
+
+🌍 全球
+1. 【其他】 Nvidia made a secret agreement with the Chinese Communist Party, House Select claims
+https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more
+2. 【终端/边缘】 Canadian Mounties raid home of unwitting occupant hosting North Korean laptop farm
+https://www.tomshardware.com/tech-industry/cyber-security/canadian-mounties-raid-home-of-unwitting-occupant-hosting-north-korean-laptop-farm-perp-was-recruited-via-fiverr-in-exchange-for-a-20-percent-cut-of-workers-income
+3. 【其他】 Anthropic paper leaves RSA encryption intact as global cybersecurity panic intensifies
+https://www.tomshardware.com/tech-industry/cyber-security/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies-november-30-study-addresses-theoretical-attacks-on-post-quantum-algorithms
+4. 【其他】 Nvidia debuts new AI models at GTC Washington, including Nemotron 4 Super and Jev-like decision model
+https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls
+5. 【其他】 China tested kinetic space weapon that can fire missiles or projectiles at other satellites, report claims
+https://www.tomshardware.com/tech-industry/space/china-tested-kinetic-space-weapon-that-can-fire-missiles-or-projectiles-at-other-satellites-report-claims-four-insiders-claim-a-low-earth-orbit-trial-of-satellite-attacking-tech-took-place-last-month
+6. 【芯片/算力】 New open-source Linux Nvidia GPU driver unlocks hidden performance and features
+https://www.tomshardware.com/pc-components/gpus/new-open-source-linux-nvidia-gpu-driver-unlocks-hidden-performance-and-features-26-percent-vram-bandwidth-boost-on-tesla-v100-cards-unlocks-sr-iov-vgpu-and-peer-to-peer-pcie-driver-written-in-rust
+
+🇨🇳 中国
+1. 【其他】 英特尔发布 Arc Pro B65 Super 工作站显卡：32GB 显存，最高 2.75GHz
+https://www.ithome.com/1/036/669.htm
+2. 【其他】 绿联 NAS 私有云官宣接入华为鸿蒙生态，适配 HarmonyOS 6.1.1 (24) 及以上系统
+https://www.ithome.com/1/036/668.htm
+3. 【其他】 华为乾崑 11 月安全出行报告发布：辅助驾驶月活用户占比 94.5%，实时累计里程破 185 亿公里
+https://www.ithome.com/1/036/657.htm
+4. 【其他】 欧盟指控 Meta 未能有效打击诈骗广告，涉嫌违反《数字服务法》
+https://www.ithome.com/1/036/648.htm
+5. 【其他】 微信安卓版 8.0.81 最新官方内测版下载发布
+https://www.ithome.com/1/036/647.htm
+6. 【其他】 华为 WATCH 6 系列智能手表推 HarmonyOS 7.0.0.115 升级，支持表端接听 / 挂断微信来电
+https://www.ithome.com/1/036/646.htm
+
+📌 说明：本日报为 RSS+关键词筛选（半自动）。
