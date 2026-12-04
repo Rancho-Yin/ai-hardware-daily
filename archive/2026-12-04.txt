@@ -18,17 +18,15 @@ https://www.tomshardware.com/tech-industry/space/china-tested-kinetic-space-weap
 https://www.tomshardware.com/pc-components/gpus/new-open-source-linux-nvidia-gpu-driver-unlocks-hidden-performance-and-features-26-percent-vram-bandwidth-boost-on-tesla-v100-cards-unlocks-sr-iov-vgpu-and-peer-to-peer-pcie-driver-written-in-rust
 
 🇨🇳 中国
-1. 【其他】 英特尔发布 Arc Pro B65 Super 工作站显卡：32GB 显存，最高 2.75GHz
-https://www.ithome.com/1/036/669.htm
-2. 【其他】 绿联 NAS 私有云官宣接入华为鸿蒙生态，适配 HarmonyOS 6.1.1 (24) 及以上系统
-https://www.ithome.com/1/036/668.htm
-3. 【其他】 华为乾崑 11 月安全出行报告发布：辅助驾驶月活用户占比 94.5%，实时累计里程破 185 亿公里
-https://www.ithome.com/1/036/657.htm
-4. 【其他】 欧盟指控 Meta 未能有效打击诈骗广告，涉嫌违反《数字服务法》
-https://www.ithome.com/1/036/648.htm
-5. 【其他】 微信安卓版 8.0.81 最新官方内测版下载发布
-https://www.ithome.com/1/036/647.htm
-6. 【其他】 华为 WATCH 6 系列智能手表推 HarmonyOS 7.0.0.115 升级，支持表端接听 / 挂断微信来电
-https://www.ithome.com/1/036/646.htm
+1. 【芯片/算力】 抛弃英伟达！腾讯、阿里、字节欲将预算转向国内芯片；华为给鸿蒙6万员工加薪；曝2027年家电、数码国补将取消，淘宝、京东等平台客服回应
+https://www.leiphone.com/category/zaobao/H7YrHIpu2DioWTLG.html
+2. 【其他】 中国游戏市场收入今年预计突破 3700 亿
+https://www.solidot.org/story?sid=86067
+3. 【其他】 Steam 11 月发行游戏逾半数使用生成式 AI
+https://www.solidot.org/story?sid=86066
+4. 【其他】 OpenAI 基金会拥有 1670 亿美元资产，为美国资产最雄厚的慈善机构
+https://www.solidot.org/story?sid=86063
+5. 【其他】 币安律师通过小额比特币支付向黑客递交法庭命令
+https://www.solidot.org/story?sid=86062
 
 📌 说明：本日报为 RSS+关键词筛选（半自动）。
