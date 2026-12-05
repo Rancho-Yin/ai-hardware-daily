@@ -1,0 +1,34 @@
+【一句话总览】
+AI硬件进入产品化阶段：更看重能效、供应链与落地场景。
+
+🤖 AI硬件日报｜2026-12-05（抓取 2026-12-04）
+
+🌍 全球
+1. 【其他】 Lego is finally selling the SMART Brick alone for $30
+https://www.tomshardware.com/tech-industry/lego-is-finally-selling-the-smart-brick-alone-for-usd30-including-an-all-in-one-activator-81-piece-set-with-a-smart-brick-and-charger-for-usd40
+2. 【其他】 Intel Foundry customers mulling equity investments, CFO reveals
+https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered
+3. 【其他】 Jensen Huang’s testimony does not compute
+https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute
+4. 【芯片/算力】 AMD’s rebadged Steam Deck chip begins to appear in budget Chinese laptops
+https://www.tomshardware.com/laptops/amds-rebadged-steam-deck-chip-begins-to-appear-in-budget-chinese-laptops-processor-resurfaces-as-ryzen-5-7525u-cpu-for-the-budget-market
+5. 【芯片/算力】 US senators grill Jensen Huang on chip smuggling during brutal hearing
+https://www.tomshardware.com/tech-industry/big-tech/us-senators-grill-jensen-huang-on-chip-smuggling-during-brutal-hearing-your-only-priority-is-nvidias-profits-and-u-s-national-security-be-damned
+6. 【其他】 32-year-old 1994 Jeep Cherokee transformed into an AI-controlled car with Claude-designed central computer
+https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-hacked-with-claude-now-has-ai-controlled-electronics-chatgpt-or-any-ai-can-be-used-to-operate-wipers-and-lights-monitor-fuel-and-more
+
+🇨🇳 中国
+1. 【机器人】 IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长
+https://www.leiphone.com/category/industrynews/tD38xnj1fq2KTMom.html
+2. 【其他】 英国 AI 大臣建议英国人开设两个银行账号
+https://www.solidot.org/story?sid=86080
+3. 【其他】 AI Coding狂飙，离企业生产力还有多远？
+https://www.leiphone.com/category/industrycloud/07ou3rKkY1WtBUZ1.html
+4. 【其他】 让大模型真正参与科研，阶跃推出 StepThesis 科研助力计划
+https://www.leiphone.com/category/aijuejinzhi/ebcmBIL9QOXbiBcK.html
+5. 【其他】 亚马逊限制销售 AI 玩具
+https://www.solidot.org/story?sid=86077
+6. 【其他】 即梦上线全新桌面客户端，提供一站式 AI 创作体验
+https://www.leiphone.com/category/industrynews/w6xYSxHw91tx0Ixj.html
+
+📌 说明：本日报为 RSS+关键词筛选（半自动）。
