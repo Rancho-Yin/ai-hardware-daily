@@ -1,0 +1,26 @@
+【一句话总览】
+AI硬件进入产品化阶段：更看重能效、供应链与落地场景。
+
+🤖 AI硬件日报｜2026-12-06（抓取 2026-12-05）
+
+🌍 全球
+1. 【机器人】 How to train your robot, with Odyssey CEO Oliver Cameron
+https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation
+2. 【其他】 Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB
+https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support
+3. 【其他】 China’s ‘scientific’ satellite reportedly tried to shoot down a ground-launched missile with a projectile shot from space
+https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets
+4. 【其他】 Solitaire is having a moment
+https://www.theverge.com/entertainment/1050453/solitaire-games-2026
+5. 【其他】 Score a 3D printer for as low as $199 before the holidays, thanks to these huge winter sale discounts
+https://www.tomshardware.com/3d-printing/score-a-3d-printer-for-as-low-as-usd199-before-the-holidays-thanks-to-these-huge-winter-sale-discounts-bargain-deals-on-bambu-lab-elegoo-and-creality-printers-with-filament-and-resin-models-and-consumables-on-sale
+6. 【其他】 Car owner uses Claude AI to correctly diagnose car problem from 2-minute audio recording
+https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis
+
+🇨🇳 中国
+1. 【其他】 加州居民有权要求与大公司的真人客服对话
+https://www.solidot.org/story?sid=86086
+2. 【其他】 椭圆曲线加密标准 ECC P-256 确认存在弱点
+https://www.solidot.org/story?sid=86085
+
+📌 说明：本日报为 RSS+关键词筛选（半自动）。
