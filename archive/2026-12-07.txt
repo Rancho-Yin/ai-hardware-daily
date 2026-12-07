@@ -1,0 +1,26 @@
+【一句话总览】
+AI硬件进入产品化阶段：更看重能效、供应链与落地场景。
+
+🤖 AI硬件日报｜2026-12-07（抓取 2026-12-06）
+
+🌍 全球
+1. 【其他】 Wrist-mounted radar turns your forearm into a multi-finger, force-sensitive trackpad
+https://www.tomshardware.com/peripherals/wearable-tech/wrist-mounted-radar-turns-your-forearm-into-a-multi-finger-force-sensitive-trackpad-millimeter-wave-radar-fits-in-a-4-to-5mm-watch-bezel-achieves-over-92-percent-gesture-accuracy-after-a-4-minute-ai-calibration
+2. 【芯片/算力】 Steam game lets you build your own GPU from scratch
+https://www.tomshardware.com/video-games/pc-gaming/steam-game-lets-you-build-your-own-gpu-from-scratch-title-turns-engineering-problems-into-a-factory-simulation-while-teaching-you-about-logic
+3. 【终端/边缘】 Framework’s Laptop 12 is still flawed but it’s more fun with Linux
+https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review
+4. 【芯片/算力】 Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux
+https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations
+5. 【其他】 Taiwan flag in a GTA 6 auto shop angers Chinese gamers
+https://www.tomshardware.com/video-games/console-gaming/taiwan-flag-in-a-gta-6-auto-shop-angers-chinese-gamers-state-media-outlet-global-times-criticizes-a-game-thats-illegal-to-purchase-or-play-in-china
+6. 【其他】 Brooklyn art space faces backlash after hosting Palantir holiday party
+https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party
+
+🇨🇳 中国
+1. 【其他】 Linux 5.x 系列内核终止支持
+https://www.solidot.org/story?sid=86089
+2. 【其他】 在一起，向未来！总台2026《鸿蒙星光盛典》祝福中国科技“明天会更好”
+https://www.leiphone.com/category/industrynews/y0u59NAXvmIN6Ibz.html
+
+📌 说明：本日报为 RSS+关键词筛选（半自动）。
