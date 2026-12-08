@@ -1,0 +1,34 @@
+【一句话总览】
+AI硬件进入产品化阶段：更看重能效、供应链与落地场景。
+
+🤖 AI硬件日报｜2026-12-08（抓取 2026-12-07）
+
+🌍 全球
+1. 【其他】 Micron Taiwan union leaders launch indefinite hunger strike targeting Taoyuan City Hall
+https://www.tomshardware.com/pc-components/dram/micron-taiwan-union-leaders-launch-indefinite-hunger-strike-targeting-taoyuan-city-hall-city-hasnt-recognized-new-cross-site-union-despite-profit-share-agreement-with-workers
+2. 【芯片/算力】 MiniMax says its M4 model on Huawei’s Ascend 950DT matches rivals on Nvidia’s GB300 in tokens per chip
+https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits
+3. 【其他】 Corsair pulls liquid cooler from retail after costly damaging leaks highlighted on social media
+https://www.tomshardware.com/pc-components/liquid-cooling/corsair-pulls-liquid-cooler-from-retail-after-costly-damaging-leaks-highlighted-on-social-media-drips-from-nautilus-ii-aio-estimated-to-have-ruined-usd2-000-of-components-in-one-users-system
+4. 【其他】 China sends four mice with wireless brain computer interfaces into space
+https://www.tomshardware.com/tech-industry/space/china-sends-four-mice-with-wireless-brain-computer-interfaces-into-space-ai-aided-tracking-studies-microgravitys-impact-on-sleep-and-stress-for-human-missions
+5. 【其他】 Intel lists Hyper-Threading bug as 'No Fix' for 12th, 13th, and 14th Gen Core CPUs
+https://www.tomshardware.com/pc-components/cpus/intel-lists-hyper-threading-bug-as-no-fix-for-12th-13th-and-14th-gen-core-cpus-an-abnormal-thread-delay-can-cause-unexpected-behavior-but-a-bios-update-may-mitigate-it
+6. 【芯片/算力】 'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage
+https://www.tomshardware.com/tech-industry/semiconductors/remember-his-face-tsmc-leader-puts-ceos-of-asml-lam-research-and-applied-materials-on-the-spot-for-global-compute-shortage-points-out-that-fab-chipmaking-tool-shortages-are-root-cause-of-maxed-out-wafer-supply
+
+🇨🇳 中国
+1. 【其他】 AI 订阅服务的留存率较低
+https://www.solidot.org/story?sid=86103
+2. 【其他】 古腾堡项目下线两周后重新上线
+https://www.solidot.org/story?sid=86101
+3. 【芯片/算力】 AI芯片越做越大，先进封装怎么跟？
+https://www.leiphone.com/category/chips/noC9EZe4zc6a67mq.html
+4. 【其他】 碳硅道统｜全维推演（14）‑生物—电子混合系统的六阶审计链条
+https://www.leiphone.com/category/industrynews/euVpWmXAwfv7sBRO.html
+5. 【其他】 独家丨Adobe Zhoutong Zhang将加入腾讯混元
+https://www.leiphone.com/category/ai/5SwhwqeMS1Ateu51.html
+6. 【其他】 碳硅道统｜全维推演（13）‑生物‑电子混合介质勘伪：3D‑MIND实验、碳硅异构构想与证据隔离标尺
+https://www.leiphone.com/category/industrynews/PQ27vBfd0GqpN4Pg.html
+
+📌 说明：本日报为 RSS+关键词筛选（半自动）。
