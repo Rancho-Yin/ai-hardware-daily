@@ -1,0 +1,34 @@
+【一句话总览】
+AI硬件进入产品化阶段：更看重能效、供应链与落地场景。
+
+🤖 AI硬件日报｜2026-12-09（抓取 2026-12-08）
+
+🌍 全球
+1. 【其他】 Chinese smugglers turn to Europe as Nvidia ends shipments to Southeast Asia
+https://www.tomshardware.com/tech-industry/semiconductors/chinese-smugglers-turn-to-europe-as-nvidia-ends-shipments-to-southeast-asia-ai-gpu-shortage-in-china-threatening-to-slow-ai-development
+2. 【其他】 AI data centers will add an average of $300 to the cost of new cars next year
+https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-will-add-an-average-of-usd300-to-the-cost-of-new-cars-next-year-automakers-spending-hundreds-of-millions-of-dollars-scrambling-to-source-semiconductors-and-dram
+3. 【其他】 Alibaba’s latest Qwen 4 model lowers the barrier for local AI by offloading 20 billion parameters to an SSD or RAM
+https://www.tomshardware.com/tech-industry/artificial-intelligence/alibabas-latest-qwen-4-model-lowers-the-barrier-for-local-ai-by-offloading-20-billion-parameters-to-an-ssd-or-ram-n-gram-lookup-table-allows-57-billion-parameter-model-to-fit-on-modest-hardware
+4. 【其他】 Facebook owner Meta abandons use of NDAs for AI data center building
+https://www.tomshardware.com/tech-industry/data-centers/facebook-owner-meta-abandons-use-of-ndas-for-ai-data-center-building-tech-giant-joins-amazon-microsoft-as-secretive-projects-face-backlash-from-communities
+5. 【其他】 GameStop’s controversial Game Informer Vault auction returns to eBay after earlier ‘policy violation’ takedown, hits $100 million again in an hour
+https://www.tomshardware.com/video-games/gamestops-controversial-game-informer-vault-auction-returns-to-ebay-after-earlier-policy-violation-takedown-hits-usd100-million-again-in-an-hour-huge-14-000-memorabilia-collection-available-for-purchase-with-huge-running-price-tag-despite-criticism
+6. 【其他】 Chinese technician rescues $9,862 gold-plated RTX 5090 Dhahab Edition that was dropped and broken before rendering a single frame
+https://www.tomshardware.com/pc-components/gpus/chinese-technician-rescues-usd9-862-gold-plated-rtx-5090-dhahab-edition-that-was-dropped-and-broken-before-rendering-a-single-frame-donor-pcb-transplant-saves-middle-east-exclusive-card-in-export-controlled-china
+
+🇨🇳 中国
+1. 【其他】 《战争雷霆》论坛关闭
+https://www.solidot.org/story?sid=86115
+2. 【其他】 Paradox 承认《Crusader Kings 3》DLC 包含 AI 辅助文本
+https://www.solidot.org/story?sid=86114
+3. 【其他】 千问创作上线HappyWan，首次生成限时免费
+https://www.leiphone.com/category/industrynews/j83yNsbhvMdRtue5.html
+4. 【其他】 深拆 Amazon Ergo：用 55B 激活参数，撬动 1.1T 参数，旗舰级 Coding 能力只卖 1 美元？
+https://www.leiphone.com/category/ai/xwnutxlAVxbyZynd.html
+5. 【其他】 调查显示八成科技从业者认为 AI 增加了工作量和工作压力
+https://www.solidot.org/story?sid=86112
+6. 【其他】 钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始
+https://www.leiphone.com/category/industrynews/IKCJ5MArr0i1YTw0.html
+
+📌 说明：本日报为 RSS+关键词筛选（半自动）。
