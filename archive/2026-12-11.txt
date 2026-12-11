@@ -1,0 +1,34 @@
+【一句话总览】
+AI硬件进入产品化阶段：更看重能效、供应链与落地场景。
+
+🤖 AI硬件日报｜2026-12-11（抓取 2026-12-10）
+
+🌍 全球
+1. 【其他】 HP confirms next-gen AMD Zen 6 mobile processors will arrive by summer next year
+https://www.tomshardware.com/pc-components/cpus/hp-confirms-next-gen-amd-zen-6-mobile-processors-will-arrive-by-summer-next-year-elitebook-x-g3-launches-with-amd-and-intel-nova-lake-in-2027
+2. 【其他】 $107 million lawsuit claims Anthropic CEO Dario Amodei admitted to authorizing torrented music for use training AI
+https://www.tomshardware.com/tech-industry/artificial-intelligence/lawsuit-claims-anthropic-ceo-dario-amodei-admitted-to-authorizing-torrented-music-for-use-training-ai-being-sued-for-usd107-million-over-700-works-identified-as-torrented-with-a-further-20-000-allegedly-illegally-used-for-ai-training
+3. 【其他】 Japanese rail company reveals 3D-printed earthquake-resistant railway platform
+https://www.tomshardware.com/3d-printing/japanese-rail-company-reveals-3d-printed-earthquake-resistant-railway-platform-modular-design-can-be-built-overnight-made-up-of-just-two-parts
+4. 【其他】 Nvidia smuggling whistleblower claims they were fired by Supermicro a month after raising export control concerns
+https://www.tomshardware.com/tech-industry/policy/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermicro-a-month-after-raising-export-control-concerns-former-sales-director-was-fired-because-of-subpar-performance-company-claims
+5. 【其他】 SpaceX wins 7-2 zoning vote for $50 billion, 6-gigawatt Colossus 3 AI data center in Arizona despite huge public opposition
+https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife
+6. 【数据中心】 Homelabber sources dream 25TB home server for less than $385 by scouring eBay and local markets for two years
+https://www.tomshardware.com/desktops/pc-building/thrifty-homelabber-spends-just-usd385-on-a-massive-25tb-home-server-after-trawling-through-ebay-and-local-markets-for-two-years-system-offers-hybrid-storage-of-20tb-hdd-5tb-ssds-for-media-server-backups-and-games
+
+🇨🇳 中国
+1. 【数据中心】 谷歌 AI 再攻生命科学：DeepMind 推出 AlphaFold Kinome 模型，从预测蛋白质结构到破解细胞“通信网络”
+https://www.ithome.com/1/040/153.htm
+2. 【其他】 今年市场已投放超 1100 款新车，1800 万辆大盘将成新常态？
+https://www.leiphone.com/category/transportation/PGoNCK1ZgxQWAMLp.html
+3. 【其他】 独家丨理想AI眼镜或将独立融资，范皓宇担任负责人
+https://www.leiphone.com/category/transportation/0APvM4FYc5RAYGzj.html
+4. 【其他】 Anthropic CEO Dario Amodei 亲自批准从影子图书馆 BT 下载盗版电子书
+https://www.solidot.org/story?sid=86134
+5. 【终端/边缘】 鸿蒙终端破亿，独立开发者和大厂都在寻找新机会
+https://www.leiphone.com/category/iot/ffWzXgbjIMGu49pZ.html
+6. 【其他】 Google 称 13 台量子计算机能在 21 秒内破解一个比特币私钥
+https://www.solidot.org/story?sid=86133
+
+📌 说明：本日报为 RSS+关键词筛选（半自动）。
