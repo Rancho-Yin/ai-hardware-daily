@@ -1,0 +1,34 @@
+【一句话总览】
+AI硬件进入产品化阶段：更看重能效、供应链与落地场景。
+
+🤖 AI硬件日报｜2026-12-12（抓取 2026-12-11）
+
+🌍 全球
+1. 【终端/边缘】 Developer builds open-source emulator that supports 386, 486, and Pentium-era PCs with automatic game configuration
+https://www.tomshardware.com/video-games/retro-gaming/developer-builds-open-source-emulator-that-supports-386-486-and-pentium-era-pcs-with-automatic-game-configuration-geardox-brings-libretro-simplicity-and-real-developer-utility-to-classic-pc-gaming-emulation-on-ms-dos-windows-3-1-and-windows-95
+2. 【其他】 400-megawatt Texas AI data center pauses construction amid uncertainty about electrical grid connection
+https://www.tomshardware.com/tech-industry/data-centers/400-megawatt-texas-ai-data-center-pauses-construction-amid-uncertainty-about-electrical-grid-connection-operator-complains-of-unfair-ercot-reclassification-following-governor-abbot-moratorium
+3. 【其他】 Lawmakers say Jensen Huang should not be Nvidia CEO after another closed-door hearing
+https://www.tomshardware.com/tech-industry/policy/lawmakers-say-jensen-huang-should-not-be-nvidia-ceo-after-another-closed-door-hearing-house-permanent-select-committee-on-intelligence-reps-saddened-and-concerned-by-answers-to-questions-on-national-security-alice-huang
+4. 【其他】 With flash prices dropping, SSDs are primed to get cheaper — steep declines in spot pricing are set to collide with more capacity coming online
+https://www.tomshardware.com/pc-components/ssds/with-flash-prices-dropping-ssds-are-primed-to-get-cheaper-steep-declines-in-spot-pricing-are-set-to-collide-with-more-capacity-coming-online
+5. 【芯片/算力】 Save $1,500 on this RTX 5090 gaming PC with a 9800X3D, just 14% more than the GPU’s standalone cost
+https://www.tomshardware.com/desktops/gaming-pcs/save-usd1-500-on-this-rtx-5090-gaming-pc-with-a-9800x3d-just-14-percent-more-than-the-gpus-standalone-cost-liquid-cooled-skytech-machine-ships-with-32gb-ddr5-and-a-2tb-ssd
+6. 【其他】 LinkedIn tracking pixel caught leaking private Backblaze B2 file names and IDs
+https://www.tomshardware.com/tech-industry/cyber-security/linkedin-tracking-pixel-caught-leaking-private-backblaze-b2-file-names-and-ids-repeat-of-2021-facebook-mishap-lands-amid-tos-backlash-over-ad-sales-and-ai
+
+🇨🇳 中国
+1. 【其他】 NASA 火星轨道器燃料耗尽，结束 25 年的任务
+https://www.solidot.org/story?sid=86146
+2. 【其他】 2027 年极有可能是有记录以来最热的一年
+https://www.solidot.org/story?sid=86145
+3. 【其他】 中国全彩 AR 突破微型化与量产瓶颈，雷鸟创新发布第四代彩色光学系统
+https://www.leiphone.com/category/weiwu/0j46v22NxkZzkkN1.html
+4. 【其他】 小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区
+https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html
+5. 【其他】 颜水成新作：当模型匹配最完美的 Harness，9B 小模型或能超过 DeepSeek、GLM
+https://www.leiphone.com/category/yanxishe/G5qKd028bpLX9CMI.html
+6. 【其他】 Hugging Face 被要求「下载实名制」，美国这一刀要切向谁？
+https://www.leiphone.com/category/yanxishe/pMV2W2IzXlLIhNsX.html
+
+📌 说明：本日报为 RSS+关键词筛选（半自动）。
