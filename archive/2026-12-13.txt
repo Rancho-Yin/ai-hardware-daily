@@ -1,0 +1,28 @@
+【一句话总览】
+AI硬件进入产品化阶段：更看重能效、供应链与落地场景。
+
+🤖 AI硬件日报｜2026-12-13（抓取 2026-12-12）
+
+🌍 全球
+1. 【芯片/算力】 Intel's first gaming-optimized chip with massive L3 cache breaks cover in early Geekbench results., challenges AMD's X3D
+https://www.tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work
+2. 【其他】 Data centers consume 50% of Dublin's power as Ireland hits Europe's highest household electricity rates
+https://www.tomshardware.com/tech-industry/data-centers/data-centers-consume-50-percent-of-dublins-power-as-ireland-hits-europes-highest-household-electricity-rates-thousands-march-to-protest-being-held-to-ransom-as-rates-are-28-percent-higher-than-european-median-un-calls-grid-strain-a-cautionary-example
+3. 【其他】 Billionaire AI mogul Dario Amodei says he talks to his horse when making big decisions
+https://www.tomshardware.com/tech-industry/artificial-intelligence/billionaire-ai-mogul-dario-amodei-says-he-talks-to-his-horse-when-making-big-decisions-you-can-just-ask-them-what-they-think-and-read-the-expression-on-their-face
+4. 【其他】 Corsair packs $1,000 64GB memory kit in crumpled paper and leaves it in mailbox
+https://www.tomshardware.com/pc-components/ram/corsair-packs-usd1-000-64gb-memory-kit-in-crumpled-paper-and-leaves-it-in-mailbox-carrier-drops-ddr5-in-mailbox-despite-absolutely-required-mandatory-in-person-signature
+5. 【终端/边缘】 Grab a new pre-built gaming PC before the holidays, starting from $1,099
+https://www.tomshardware.com/desktops/gaming-pcs/grab-a-new-pre-built-gaming-pc-before-the-holidays-starting-from-usd1-099-save-up-to-usd1-800-on-new-rigs-with-nvidia-and-amd-gpus-while-you-can-from-rtx-5060s-to-rtx-5090s
+6. 【其他】 AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video
+https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models
+
+🇨🇳 中国
+1. 【其他】 AI办公进企业，WPS Comate的To B生意怎么做？
+https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html
+2. 【其他】 清华 北大 港大 加州伯克利等名校选手亮相，ATEC2026香港山地拼真机
+https://www.leiphone.com/category/ai/l0vMO6alf72c1GZu.html
+3. 【机器人】 打造具身智能的“图灵测试”，蚂蚁ATEC2026让机器人上山“越野”
+https://www.leiphone.com/category/industrynews/kM16be2KGkCaqXrP.html
+
+📌 说明：本日报为 RSS+关键词筛选（半自动）。
