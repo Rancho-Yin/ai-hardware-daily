@@ -1,0 +1,34 @@
+【一句话总览】
+AI硬件进入产品化阶段：更看重能效、供应链与落地场景。
+
+🤖 AI硬件日报｜2026-12-14（抓取 2026-12-13）
+
+🌍 全球
+1. 【其他】 Tesla Cybercab rider ‘held hostage by a cat’ during $5-per-ride Miami launch
+https://www.tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff
+2. 【其他】 Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays
+https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026
+3. 【其他】 Electronics whiz stranded by proprietary Sony SSD, so they built their own
+https://www.tomshardware.com/pc-components/ssds/electronics-whiz-stranded-by-proprietary-sony-ssd-built-their-own-open-source-replacement-drive-design-shared-on-github-sony-vaio-p-series-umpc-lives-again
+4. 【其他】 Ukrainian dev builds 1:1 Kyiv air defense game in under 25 days using Claude Code
+https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually
+5. 【其他】 Why I’m returning the hottest cameras of the year
+https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins
+6. 【其他】 China showcases 1,010-drone swarm warfare drill at Airshow China 2026
+https://www.tomshardware.com/tech-industry/drones/china-showcases-1-010-drone-swarm-warfare-drill-at-airshow-china-2026-610-ai-driven-interceptors-use-nets-blasts-and-collisions-to-finish-off-400-uav-assault-with-triple-layer-defense
+
+🇨🇳 中国
+1. 【其他】 家里的生态系统
+https://www.solidot.org/story?sid=86155
+2. 【其他】 OpenAI 发布扩展黎曼猜想证明
+https://www.solidot.org/story?sid=86154
+3. 【其他】 2026年前三季度，追觅扫地机销额出货量位居欧洲第一
+https://www.leiphone.com/category/industrynews/J1XZOalGgOc7iA98.html
+4. 【其他】 追觅扫地机欧洲市场双第一，筑牢增长基本盘
+https://www.leiphone.com/category/industrynews/UEnkLONcZJpQeLq7.html
+5. 【数据中心】 德州拟建数据中心项目大部分未找到客户
+https://www.solidot.org/story?sid=86153
+6. 【数据中心】 捷克政府因网络攻击关闭 IT 系统
+https://www.solidot.org/story?sid=86151
+
+📌 说明：本日报为 RSS+关键词筛选（半自动）。
