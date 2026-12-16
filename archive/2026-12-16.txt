@@ -4,31 +4,31 @@ AI硬件进入产品化阶段：更看重能效、供应链与落地场景。
 🤖 AI硬件日报｜2026-12-16（抓取 2026-12-15）
 
 🌍 全球
-1. 【其他】 The Dia browser is going all in on the split screen
-https://www.theverge.com/tech/1056331/dia-browser-splits-ai
-2. 【其他】 Hobbyist cracks predicting Russian Cold War-era Doomsday Radio using AI
+1. 【其他】 Hobbyist cracks predicting Russian Cold War-era Doomsday Radio using AI
 https://www.tomshardware.com/tech-industry/artificial-intelligence/hobbyist-cracks-predicting-russian-cold-war-era-doomsday-radio-using-ai-llms-absorbed-3-759-logged-messages-and-1986-soviet-manual-but-message-meanings-remain-obscured
-3. 【其他】 Apple begins shipping Mac Minis assembled in Houston
-https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston
-4. 【其他】 Nvidia posts ‘en-VID-ee-uh’ pronunciation lesson after brutal grillings on Capitol Hill
+2. 【其他】 Nvidia posts ‘en-VID-ee-uh’ pronunciation lesson after brutal grillings on Capitol Hill
 https://www.tomshardware.com/tech-industry/big-tech/nvidia-decides-that-now-is-a-good-time-to-teach-us-how-to-pronounce-its-name-then-doubles-down-with-something-even-worse
-5. 【其他】 Epic Games COO blasted after claiming AI could build a GTA VI-scale game in ‘a few months’
+3. 【其他】 Epic Games COO blasted after claiming AI could build a GTA VI-scale game in ‘a few months’
 https://www.tomshardware.com/tech-industry/artificial-intelligence/epic-games-coo-blasted-after-claiming-ai-could-build-a-gta-vi-scale-game-in-a-few-months-says-he-plans-to-hone-the-fun-of-award-winning-game-using-ai-agents-and-hardware
-6. 【其他】 Google’s Antigravity AI tool patched after it was caught writing 287GB to an SSD in 3.5 hours, ate 20% of a drive's lifespan
+4. 【其他】 Google’s Antigravity AI tool patched after it was caught writing 287GB to an SSD in 3.5 hours, ate 20% of a drive's lifespan
 https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-antigravity-ai-tool-patched-after-it-was-caught-writing-287gb-to-an-ssd-in-3-5-hours-ate-20-percent-of-a-drives-lifespan-excessive-writes-and-rewrites-attributed-to-background-task-tracking
+5. 【其他】 This Retro Games TheA1200 ships in nostalgic chassis with 25 games
+https://www.tomshardware.com/video-games/retro-gaming/this-retro-games-thea1200-ships-in-nostalgic-chassis-with-25-games-usd189-commodore-amiga-emulator-is-available-now
+6. 【其他】 Rapidus bets on Nvidia-powered digital twins to accelerate production amid 2nm production delays
+https://www.tomshardware.com/tech-industry/semiconductors/rapidus-bets-on-nvidia-powered-digital-twins-to-accelerate-production-amid-2nm-production-delays-virtual-fab-simulations-compress-development-cycles-before-volume-production-begins
 
 🇨🇳 中国
-1. 【其他】 谷歌分析 6000 万次 AI 交互：年轻人引领全球 AI 普及，AI 已渗透多数职业
-https://www.ithome.com/1/042/513.htm
-2. 【其他】 Omdia：通用 DRAM 内存价格将在 2028 年转跌 12%，2029 年再跌 30%
-https://www.ithome.com/1/042/512.htm
-3. 【其他】 塔防游戏《植物大战僵尸 2》鸿蒙版官宣明日上线，号称“还是原来的味道”
-https://www.ithome.com/1/042/511.htm
-4. 【其他】 OpenAI：2027 年将成为智能体企业元年
-https://www.ithome.com/1/042/501.htm
-5. 【其他】 《我爱我家》AI 续集因侵权下架：作者致歉称出于喜爱与怀念制作，已第一时间删除
-https://www.ithome.com/1/042/494.htm
-6. 【其他】 谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作
-https://www.ithome.com/1/042/492.htm
+1. 【其他】 美团AI浏览器Tabbit 2.0上线，中文名“页问”同步启用
+https://www.leiphone.com/category/industrynews/EwpDnOIcoez0YJwt.html
+2. 【其他】 景烁科技 CEO 霍达：文远 001号员工带队，做懂模型的数据基础设施商丨物理 AI 50人
+https://www.leiphone.com/category/transportation/lc80El5sRjyzo016.html
+3. 【其他】 智驾重卡盈利模式尚未跑通，为何新一轮入局潮又开始？
+https://www.leiphone.com/category/transportation/aRNv1d2S97IV0C9N.html
+4. 【其他】 AI跑了200亿英里「假路」，为什么「真路」反而更值钱？
+https://www.leiphone.com/category/transportation/VX25c3PCV4slpSRI.html
+5. 【其他】 碳硅道统｜全维推演（17）·文明认知升维总篇
+https://www.leiphone.com/category/industrynews/BiW1bT6qNk4Vws31.html
+6. 【其他】 碳硅道统｜全维推演（18）‑有生于无：有限智能的显化‑背景元认知与文明‑碳硅共生的全维终极推演
+https://www.leiphone.com/category/industrynews/mxo4OXDdA3SghhmE.html
 
 📌 说明：本日报为 RSS+关键词筛选（半自动）。
