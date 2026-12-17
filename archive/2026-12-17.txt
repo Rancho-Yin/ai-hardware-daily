@@ -1,0 +1,34 @@
+【一句话总览】
+AI硬件进入产品化阶段：更看重能效、供应链与落地场景。
+
+🤖 AI硬件日报｜2026-12-17（抓取 2026-12-16）
+
+🌍 全球
+1. 【其他】 Mexico exports feed US AI data center boom
+https://www.tomshardware.com/tech-industry/manufacturing/mexico-exports-feed-us-ai-data-center-boom-27-percent-of-the-companys-exports-are-now-electronics-including-servers-country-just-behind-taiwan-for-us-server-exports
+2. 【其他】 Nvidia Shield 2 running Android 16 with 4GB of RAM leaked in open-source YouTube code
+https://www.tomshardware.com/tech-industry/nvidia-shield-2-running-android-16-with-4gb-of-ram-leaked-in-open-source-youtube-code-github-commit-suggests-developers-are-already-testing-the-product
+3. 【芯片/算力】 Developers build an open-source OS that runs AI agents inside an Nvidia GPU
+https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu
+4. 【芯片/算力】 OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input
+https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam
+5. 【芯片/算力】 SK Hynix eyes up to $3.1 billion for its first Japanese chip packaging plant and R&D hub
+https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns
+6. 【其他】 Jensen Huang admits to more affairs with foreign during Intelligence Committee hearing
+https://www.tomshardware.com/tech-industry/policy/jensen-huang-admits-to-more-affairs-with-foreign-women-during-intelligence-committee-hearing-embattled-ceo-will-struggle-to-survive-as-nvidia-chief-in-the-long-run-us-ambassador-says
+
+🇨🇳 中国
+1. 【其他】 欧盟成员国同意启动自己的载人航天项目
+https://www.solidot.org/story?sid=86187
+2. 【其他】 Ray7 702EMB宁德版上市售13.47万元，13万级华系超级纯电轿车再进阶
+https://www.leiphone.com/category/industrynews/FsI7MgeziPP39xPv.html
+3. 【其他】 碎纸机不再安全？20 分钟还原私密文件残渣，GPT-6.3 Astra 突破了什么？
+https://www.leiphone.com/category/yanxishe/BPJtVL91lHdiSlPp.html
+4. 【其他】 AI正在重塑软件行业，深圳这场论坛讨论了什么？
+https://www.leiphone.com/category/industrynews/Q62tjfElJ8CxdHmq.html
+5. 【机器人】 递刀给幼儿、撒谎隐瞒！Anthropic 实测大模型控制机器人有安全风险
+https://www.leiphone.com/category/ai/CemTgLk4R2ojmsDo.html
+6. 【机器人】 交付期限仅剩二十多天！海外人形机器人 NEO 能否如期交付？
+https://www.leiphone.com/category/ai/TyZOGf8KhOrylF7M.html
+
+📌 说明：本日报为 RSS+关键词筛选（半自动）。
