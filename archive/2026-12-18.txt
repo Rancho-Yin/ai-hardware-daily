@@ -1,0 +1,34 @@
+【一句话总览】
+AI硬件进入产品化阶段：更看重能效、供应链与落地场景。
+
+🤖 AI硬件日报｜2026-12-18（抓取 2026-12-17）
+
+🌍 全球
+1. 【其他】 Lenovo could bring Nvidia's RTX Spark to its Legion gaming lineup
+https://www.tomshardware.com/laptops/gaming-laptops/lenovo-could-bring-nvidias-rtx-spark-to-its-legion-gaming-lineup-legion-7n-to-make-ces-2027-debut
+2. 【芯片/算力】 Free vibe coded project brings GPU enhancement and 10x frame generation to movies and videos on PC
+https://www.tomshardware.com/software/video-editing-graphic-design/free-vibe-coded-project-brings-gpu-enhancement-and-10x-frame-generation-to-movies-and-videos-on-pc-mpc-hc-and-separate-browser-extension-work-on-hd-fhd-and-even-uhd
+3. 【芯片/算力】 Foxconn fires subsidiary employees for stealing Nvidia B200 GPUs
+https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china
+4. 【其他】 AceMagic Retro X5 2026 review: modern Ryzen muscle hides in a nostalgic plastic case
+https://www.tomshardware.com/desktops/mini-pcs/acemagic-retro-x5-2026-review
+5. 【数据中心】 ‘World’s largest open library’ goes offline unexpectedly, servers hit by mystery enforcement action
+https://www.tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation
+6. 【芯片/算力】 $80 medical imaging GPU converted into a gaming card with 8GB of VRAM, runs Fortnite at 75 FPS
+https://www.tomshardware.com/pc-components/gpus/usd80-medical-imaging-gpu-converted-into-a-gaming-card-with-8gb-of-vram-runs-fortnite-at-75-fps-runs-games-on-windows-11-thanks-to-unofficial-radeon-id-driver-packager
+
+🇨🇳 中国
+1. 【其他】 刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明
+https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html
+2. 【其他】 多拿 1530 万不要，Character.AI 为什么不卖给孙割？
+https://www.leiphone.com/category/yanxishe/d0yVULkXQiJP3A2N.html
+3. 【其他】 Adobe 为其应用加入生成式 AI 关闭开关
+https://www.solidot.org/story?sid=86197
+4. 【其他】 深圳让全球先见未来：一场 AI 硬件的 “提前上映”
+https://www.leiphone.com/category/weiwu/4X5royw22oc0yZbg.html
+5. 【其他】 独家丨梁锋华职位调整：从长线智能总经理到阿维塔智驾总监
+https://www.leiphone.com/category/transportation/jWvxKS7EEZMBrKcL.html
+6. 【其他】 智源开源 OCDDE：基于 OC2.5 系综采样，打通结构预测到药物研发决策的闭环
+https://www.leiphone.com/category/ai/otCfu2JvONdaOPHE.html
+
+📌 说明：本日报为 RSS+关键词筛选（半自动）。
