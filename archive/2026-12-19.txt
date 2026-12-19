@@ -1,0 +1,34 @@
+【一句话总览】
+AI硬件进入产品化阶段：更看重能效、供应链与落地场景。
+
+🤖 AI硬件日报｜2026-12-19（抓取 2026-12-18）
+
+🌍 全球
+1. 【其他】 007 First Light is getting a sequel
+https://www.theverge.com/entertainment/1059072/007-first-light-sequel
+2. 【其他】 Strix Halo and Gorgon Halo are still scoring new design wins, but extra RAM can’t fix AMD’s compute gap
+https://www.tomshardware.com/desktops/mini-pcs/strix-halo-and-gorgon-halo-are-still-scoring-new-design-wins-but-extra-ram-cant-fix-amds-compute-gap-nvidias-gb10-and-apple-silicon-squeeze-amds-uma-socs-on-performance-despite-early-start
+3. 【其他】 Acer Predator Atlas 8 Review: The best-priced Arc G3 Extreme handheld yet, but still pricey
+https://www.tomshardware.com/video-games/handheld-gaming/acer-predator-atlas-8-review-the-best-priced-arc-g3-extreme-handheld-yet-but-still-pricey
+4. 【其他】 The Snap Specs are a disaster
+https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses
+5. 【其他】 Leaked specs reveal a better processor and battery life for the Google Pixel 11a
+https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak
+6. 【芯片/算力】 Nvidia will charge $5 per GPU-hour to rent AI servers to its customers instead of selling them to curb smuggling to China
+https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership
+
+🇨🇳 中国
+1. 【芯片/算力】 特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报
+https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html
+2. 【其他】 60万保时捷报价13万无人买！网友：这些豪车买得起养不起；新国标充电宝卖到四百多元，涨价60元到100元；曝黄仁勋承认与更多女性发生关系
+https://www.leiphone.com/category/zaobao/IL9Ps5W2QsZ073yI.html
+3. 【其他】 云图知行张凡：放弃地面采集，押注 AI 生成地图 | 世界模型 50 人
+https://www.leiphone.com/category/ai/S2zHeyvKvlk4lrFc.html
+4. 【机器人】 从好莱坞工作室到车企与机器人团队，Seedance 客户生态亮相 FORCE 大会
+https://www.leiphone.com/category/industrynews/GY9mCJ8U13ouONut.html
+5. 【其他】 Anthropic 提供 1 亿美元去验证 AI 生成的生物学猜想
+https://www.solidot.org/story?sid=86206
+6. 【其他】 金山世游《鹅鸭杀》入选2026年度精选移动游戏案例
+https://www.leiphone.com/category/industrynews/jL7CjkbSEcPxal1X.html
+
+📌 说明：本日报为 RSS+关键词筛选（半自动）。
