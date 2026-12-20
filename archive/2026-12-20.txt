@@ -1,0 +1,34 @@
+【一句话总览】
+AI硬件进入产品化阶段：更看重能效、供应链与落地场景。
+
+🤖 AI硬件日报｜2026-12-20（抓取 2026-12-19）
+
+🌍 全球
+1. 【芯片/算力】 Nvidia’s new rules force AI clouds to track who really rents their AI GPUs
+https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays
+2. 【芯片/算力】 Tesla’s R&D Terafab chip fab cost jumps 167% to $8 billion in under eight months
+https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex
+3. 【其他】 The year AI got better, and the backlash got worse
+https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review
+4. 【芯片/算力】 Gaming PC stuffed inside an outdoor air conditioning unit runs 30C cooler on the RTX 3080 GPU
+https://www.tomshardware.com/pc-components/pc-cases/gaming-pc-stuffed-inside-an-outdoor-air-conditioning-unit-runs-30c-cooler-on-the-rtx-3080-gpu-intel-core-i9-14900k-cpu-temps-drop-to-20c
+5. 【其他】 Of course AI can’t make GTA VI
+https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games
+6. 【其他】 Dune II 3D remake expands game footprint from four to 5,000 floppy disks
+https://www.tomshardware.com/video-games/retro-gaming/dune-ii-3d-remake-expands-game-footprint-from-four-to-5-000-floppy-disks-thankfully-dune-20k-is-actually-a-free-7-7gb-zip-download-with-no-diskettes-required
+
+🇨🇳 中国
+1. 【其他】 OpenAI GPT-6.3 Astra 学会汽修了，听声就能修
+https://www.ithome.com/1/044/632.htm
+2. 【其他】 《白银之城》就公测问题致歉并发放补偿：送自选五星与抽卡资源，华为鸿蒙适配与云游戏开发中
+https://www.ithome.com/1/044/630.htm
+3. 【其他】 马斯克：二手特斯拉价格正上涨，已停产的 Model S/X 未来或比新车还贵
+https://www.ithome.com/1/044/629.htm
+4. 【其他】 神舟战神 T10 游戏本新增 i7-13650HX + RTX 5070Ti 配置：16GB 内存 +1TB SSD，首发 10999 元
+https://www.ithome.com/1/044/628.htm
+5. 【其他】 我国建成世界最大规模强流质子超导直线加速器，CiADS 超导直线加速器全线真空贯通
+https://www.ithome.com/1/044/618.htm
+6. 【其他】 华为鸿蒙平台适配游戏超 3.6 万款，玩家渗透率超 50%、付费率提升超 35%
+https://www.ithome.com/1/044/617.htm
+
+📌 说明：本日报为 RSS+关键词筛选（半自动）。
