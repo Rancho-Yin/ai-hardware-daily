@@ -1,0 +1,34 @@
+【一句话总览】
+AI硬件进入产品化阶段：更看重能效、供应链与落地场景。
+
+🤖 AI硬件日报｜2026-12-21（抓取 2026-12-20）
+
+🌍 全球
+1. 【其他】 EFF blocks Google Search AI overviews with an open-source, human-made browser extension
+https://www.tomshardware.com/tech-industry/artificial-intelligence/eff-blocks-google-search-ai-overviews-with-an-open-source-human-made-browser-extension-just-the-links-runs-in-all-major-browsers-and-doesnt-ruin-the-search-results
+2. 【其他】 Intel-backed open-source AV2 encoder is now available for testing
+https://www.tomshardware.com/service-providers/streaming/intel-backed-open-source-av2-encoder-is-now-available-for-testing-aomedia-claims-av2-is-typically-30-percent-more-efficient-than-av1
+3. 【其他】 Researchers develop an energy-efficient LLM that cuts energy use 96% and uses only2.5 watts to produce 100 words per second
+https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus
+4. 【其他】 Dev makes a better Bambu Lab print watcher that doesn’t use AI to stop failed prints
+https://www.tomshardware.com/3d-printing/dev-makes-a-better-bambu-lab-print-watcher-that-doesnt-use-ai-to-stop-failed-prints-3d-print-monitor-uses-simulated-g-code-and-computer-vision-to-match-real-world-geometry
+5. 【终端/边缘】 Open-source Stuttometer pinpoints PC game stutter causes in real time
+https://www.tomshardware.com/video-games/pc-gaming/open-source-stuttometer-pinpoints-pc-game-stutter-causes-in-real-time-runs-on-24mb-of-ram-with-no-dll-injection-or-kernel-drivers
+6. 【其他】 Redditor says a stranger keeps remotely hijacking their 3D printer, starting rogue Christmas prints
+https://www.tomshardware.com/3d-printing/redditor-says-a-stranger-keeps-hijacking-their-3d-printer-creality-k2-combo-factory-reset-fails-to-stop-rogue-christmas-prints-blocking-alibaba-cloud-buys-eight-quiet-hours
+
+🇨🇳 中国
+1. 【机器人】 对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 AI 50 人
+https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html
+2. 【其他】 北京市首个人工智能安全产业园在朝阳开园
+https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html
+3. 【其他】 博世陈大宇：全球视眼，将中国智驾带向更广阔的市场
+https://www.leiphone.com/category/transportation/tFLzc2amSPA7oExU.html
+4. 【其他】 地平线余凯：闭幕致辞
+https://www.leiphone.com/category/transportation/yVWTfvcYj6mOm2Uv.html
+5. 【其他】 共议整车智能下一程，探索物理AI新领域，第二届地平线技术生态大会成功举办
+https://www.leiphone.com/category/transportation/cD5pR2cu2l5zBB5Q.html
+6. 【其他】 圆桌论坛：链接全球生态，激活智能驾驶出海新动能
+https://www.leiphone.com/category/transportation/XipkjPWiRCpDOG4B.html
+
+📌 说明：本日报为 RSS+关键词筛选（半自动）。
