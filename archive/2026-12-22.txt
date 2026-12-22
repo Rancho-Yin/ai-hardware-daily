@@ -1,0 +1,34 @@
+【一句话总览】
+AI硬件进入产品化阶段：更看重能效、供应链与落地场景。
+
+🤖 AI硬件日报｜2026-12-22（抓取 2026-12-21）
+
+🌍 全球
+1. 【其他】 The AirPods Max 2 are still down to their lowest price
+https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale
+2. 【其他】 Open-source AI engine squeezes DeepSeek’s massive 552-billion-parameter AI onto a 12GB RTX 3060 by streaming 80% of it from an SSD
+https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram
+3. 【其他】 Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI
+https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic
+4. 【芯片/算力】 AMD’s latest Radeon driver reportedly breaks video playback on RX 7000 and some RX 6000 GPUs
+https://www.tomshardware.com/pc-components/gpu-drivers/amds-latest-radeon-driver-reportedly-breaks-video-playback-on-rx-7000-and-some-rx-6000-gpus-a-forum-user-found-the-looping-bug-in-a-test-build-days-before-launch
+5. 【其他】 Micron says it holds zero strategic agreements with Chinese firms
+https://www.tomshardware.com/tech-industry/semiconductors/micron-says-it-holds-zero-strategic-agreements-with-chinese-firms-company-says-china-expected-to-account-for-less-than-10-percent-of-2027-revenue
+6. 【芯片/算力】 Beyond GPUs in the Zettascale Era — AI-assisted software, CPUs, and specialized accelerators challenge Nvidia's dominance
+https://www.tomshardware.com/pc-components/gpus/beyond-gpus-in-the-zettascale-era-ai-assisted-software-cpus-and-specialized-accelerators-challenge-nvidias-dominance
+
+🇨🇳 中国
+1. 【其他】 AI 辅助论文中的引用错误在 2026 年显著减少
+https://www.solidot.org/story?sid=86224
+2. 【其他】 Meta 将监视 Muse 用户的会话
+https://www.solidot.org/story?sid=86223
+3. 【芯片/算力】 曝更多手机厂考虑取消充电器；特朗普：芯片是中国制造的，不卖中国很荒唐；苹果：正研发新一代AI智能体
+https://www.leiphone.com/category/zaobao/mxByEgafJAlJPdfi.html
+4. 【其他】 九章云极荣获雷峰网 “年度AI Infra计算优化突破奖”
+https://www.leiphone.com/category/industrynews/wK2I8QCumHcMhKbs.html
+5. 【其他】 零下40℃见真章，启境双智能旗舰驰骋漠河
+https://www.leiphone.com/category/industrynews/QnYOR6l33AKH9KUV.html
+6. 【其他】 逾 74 万唐吉诃德客户信息泄漏
+https://www.solidot.org/story?sid=86219
+
+📌 说明：本日报为 RSS+关键词筛选（半自动）。
