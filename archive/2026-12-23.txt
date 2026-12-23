@@ -1,0 +1,34 @@
+【一句话总览】
+AI硬件进入产品化阶段：更看重能效、供应链与落地场景。
+
+🤖 AI硬件日报｜2026-12-23（抓取 2026-12-22）
+
+🌍 全球
+1. 【其他】 Linux 7.5 makes cheap USB flash drives up to 3x faster
+https://www.tomshardware.com/software/linux/linux-7-5-makes-cheap-usb-flash-drives-up-to-3x-faster-self-described-not-a-c-dev-fixed-a-years-long-bug-with-an-ai-assistant
+2. 【其他】 FTC sues Roblox for allegedly misleading parents about child safety
+https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit
+3. 【芯片/算力】 Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants
+https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators
+4. 【数据中心】 Phison brings NSA-grade post-quantum cryptography to consumer E28 and E37T PCIe 5.0 SSD controllers
+https://www.tomshardware.com/pc-components/ssds/phison-adds-post-quantum-cryptography-to-its-mainstream-e28-and-e37t-pcie-5-0-ssd-controllers-now-in-mass-production-pcie-6-0-x3-enterprise-controller-gets-it-from-the-start
+5. 【其他】 Save $750 on the Asus V16 at Best Buy
+https://www.tomshardware.com/laptops/gaming-laptops/save-usd750-on-the-asus-v16-at-best-buy-this-affordable-entry-level-gaming-laptop-comes-with-a-large-144hz-16-inch-display-and-rtx-5050-graphics
+6. 【其他】 Hyrule comes to life in the first Legend of Zelda movie trailer
+https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer
+
+🇨🇳 中国
+1. 【机器人】 征程®6生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台
+https://www.leiphone.com/category/transportation/IUmCh0dlkhEQjEeU.html
+2. 【其他】 离谱！买TCL电视送爱奇艺「终身会员」结果12年失效，客服称电视超出「安全使用期限」；DeepSeek将向普通用户收费；黄仁勋向全体员工致歉
+https://www.leiphone.com/category/zaobao/ngK1a9he9WQ7bCc5.html
+3. 【机器人】 元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场
+https://www.leiphone.com/category/transportation/i5QMeo7hWn3XDLOF.html
+4. 【其他】 ShinyHunters 成员被控雇凶杀人
+https://www.solidot.org/story?sid=86232
+5. 【其他】 EFF 发布浏览器扩展从搜索结果里过滤 AI 生成内容
+https://www.solidot.org/story?sid=86231
+6. 【机器人】 地平线苏治中：如何做好端侧具身智能
+https://www.leiphone.com/category/robot/HFTWw84IfNXUhSkg.html
+
+📌 说明：本日报为 RSS+关键词筛选（半自动）。
