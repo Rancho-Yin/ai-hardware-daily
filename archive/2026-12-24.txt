@@ -1,0 +1,34 @@
+【一句话总览】
+AI硬件进入产品化阶段：更看重能效、供应链与落地场景。
+
+🤖 AI硬件日报｜2026-12-24（抓取 2026-12-23）
+
+🌍 全球
+1. 【其他】 PewDiePie's 'uncensored' Odysseus AI agent hit by critical prompt injection flaw
+https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepies-uncensored-odysseus-ai-agent-hit-by-critical-prompt-injection-flaw-rss-headlines-and-calendar-invites-can-execute-malicious-commands-with-no-stable-patch-yet
+2. 【其他】 Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off
+https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale
+3. 【其他】 Claude is refusing to do a ton of math now
+https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now
+4. 【其他】 Werwulf is Robert Eggers’ nastiest nightmare yet
+https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers
+5. 【芯片/算力】 Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom
+https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom
+6. 【芯片/算力】 Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs
+https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too
+
+🇨🇳 中国
+1. 【数据中心】 循环神经网络又要回来了
+https://www.solidot.org/story?sid=86241
+2. 【其他】 子宫内并非漆黑一片
+https://www.solidot.org/story?sid=86240
+3. 【其他】 火山引擎 FORCE 观察：从好莱坞片场到中国农场，AI 落地的几笔经济账
+https://www.leiphone.com/category/industrynews/0x00iT69rM6gUiTf.html
+4. 【其他】 雪中送炭！京东宣布向追觅注资，俞浩：感谢东哥；3C跨境大卖被曝裁员，涉及研发营销等多个部门；小红书被曝即将上线众筹功能丨雷峰早报
+https://www.leiphone.com/category/zaobao/uJG3G51FekyGhwXa.html
+5. 【其他】 盘点2026年国产大模型十大进展：月更迭代 加速创新
+https://www.leiphone.com/category/industrynews/DcelyTf7XUpk9XFl.html
+6. 【其他】 独家丨港理港科硕博团队创业智能骨盆带，完成天使及天使+轮
+https://www.leiphone.com/category/weiwu/llK5AuC4svdpzsXQ.html
+
+📌 说明：本日报为 RSS+关键词筛选（半自动）。
