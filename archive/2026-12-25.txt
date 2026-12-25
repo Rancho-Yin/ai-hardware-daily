@@ -1,0 +1,34 @@
+【一句话总览】
+AI硬件进入产品化阶段：更看重能效、供应链与落地场景。
+
+🤖 AI硬件日报｜2026-12-25（抓取 2026-12-24）
+
+🌍 全球
+1. 【其他】 120-year-old Xerox's shares rocket 110% as printed documents expected to protect against AI-powered cyberattacks
+https://www.tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges
+2. 【其他】 Pentagon bans US military from buying Bambu Lab, Creality, and Elegoo 3D printers
+https://www.tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-bambu-lab-creality-and-elegoo-3d-printers-bars-military-purchases-of-popular-chinese-brands-with-no-expiration-date-no-general-waiver
+3. 【其他】 Grab Apple's MacBook Air with M5 at $300 off
+https://www.tomshardware.com/laptops/macbooks/grab-apples-macbook-air-with-m5-at-usd300-off-best-buy-discounts-every-13-inch-and-15-inch-configuration-for-christmas
+4. 【芯片/算力】 China's chipmaking equipment imports hit a record $31.5 billion
+https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys
+5. 【其他】 Annoyed by Gigabyte's automatic OLED monitor dimming, modder fixes feature with a one-byte AI firmware mod
+https://www.tomshardware.com/monitors/gaming-monitors/annoyed-by-gigabytes-automatic-oled-monitor-dimming-modder-fixes-feature-with-a-one-byte-ai-firmware-mod-unlocks-static-control-though-bricking-and-burn-in-risks-remain
+6. 【其他】 AMD’s decade+ old Piledriver and Excavator CPUs get up to 6.5X performance boosts after AI uncovers code compiler optimizations
+https://www.tomshardware.com/pc-components/cpus/amds-decade-old-piledriver-and-excavator-cpus-get-up-to-6-5x-performance-boosts-after-ai-uncovers-code-compiler-optimizations-pending-ai-assisted-gcc-patches-fix-four-missed-optimizations
+
+🇨🇳 中国
+1. 【其他】 荷兰禁售 Meta 智能眼镜
+https://www.solidot.org/story?sid=86250
+2. 【其他】 时区如何影响漏洞响应速度
+https://www.solidot.org/story?sid=86248
+3. 【其他】 AI 公司高管雇佣女巫提供商业指导和魔法服务
+https://www.solidot.org/story?sid=86246
+4. 【终端/边缘】 微软将询问 Edge 用户自愿将密码和浏览记录同步到 Copilot
+https://www.solidot.org/story?sid=86245
+5. 【其他】 巴基斯坦航天员掌握 1000 个中文专业术语
+https://www.solidot.org/story?sid=86244
+6. 【机器人】 我们开始像 AI 聊天机器人那样说话？
+https://www.solidot.org/story?sid=86242
+
+📌 说明：本日报为 RSS+关键词筛选（半自动）。
