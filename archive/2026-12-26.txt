@@ -1,0 +1,28 @@
+【一句话总览】
+AI硬件进入产品化阶段：更看重能效、供应链与落地场景。
+
+🤖 AI硬件日报｜2026-12-26（抓取 2026-12-25）
+
+🌍 全球
+1. 【其他】 The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more
+https://www.tomshardware.com/pc-components/the-uks-best-boxing-day-tech-deals-at-amazon-argos-currys-very-and-more-huge-price-drops-on-gaming-pcs-3d-printers-laptops-and-peripherals
+2. 【其他】 Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory
+https://www.tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others
+3. 【其他】 I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good
+https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni
+4. 【其他】 AI lab crams an entire text-to-speech AI into a 2,795-byte QR code
+https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download
+5. 【芯片/算力】 Trump to sign sweeping AI chip and tool export bill despite economic warnings
+https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures
+6. 【芯片/算力】 World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges
+https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus
+
+🇨🇳 中国
+1. 【数据中心】 2026 年日本网络攻击受害数两倍多于 2025 年
+https://www.solidot.org/story?sid=86255
+2. 【其他】 大语言模型会在患者抵触时放弃安全医疗建议
+https://www.solidot.org/story?sid=86253
+3. 【其他】 Anthropic 新模型拒绝回答数学问题
+https://www.solidot.org/story?sid=86251
+
+📌 说明：本日报为 RSS+关键词筛选（半自动）。
