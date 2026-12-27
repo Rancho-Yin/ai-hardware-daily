@@ -1,0 +1,32 @@
+【一句话总览】
+AI硬件进入产品化阶段：更看重能效、供应链与落地场景。
+
+🤖 AI硬件日报｜2026-12-27（抓取 2026-12-26）
+
+🌍 全球
+1. 【芯片/算力】 AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs
+https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops
+2. 【芯片/算力】 China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs
+https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply
+3. 【其他】 One company says Congress just gave it a green light for deep-sea mining
+https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit
+4. 【芯片/算力】 Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’
+https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project
+5. 【其他】 Windows 11 gets Linux-inspired verbose boot and shutdown logging via new NTDEV mod
+https://www.tomshardware.com/software/windows/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-via-new-ntdev-mod-tool-replaces-startup-logo-with-deeper-real-time-diagnostics-than-stock-windows
+
+🇨🇳 中国
+1. 【其他】 4199 元起华为 Mate 80/Pro 系列官方翻新机上市：非凡大师最高 9999 元，较新机低 1200~2300 元
+https://www.ithome.com/1/047/990.htm
+2. 【其他】 卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成
+https://www.ithome.com/1/047/989.htm
+3. 【其他】 华为 Mate 90 Air 推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本：新增录屏批注、随选朗读等功能
+https://www.ithome.com/1/047/988.htm
+4. 【数据中心】 项目始于 1999 年：去中心化网络 Freenet 1.0 正式发布，用户共同贡献带宽、存储和计算能力
+https://www.ithome.com/1/047/986.htm
+5. 【其他】 奇瑞全新艾瑞泽 7 部分规格公布，12 月 28 日全球上市
+https://www.ithome.com/1/047/985.htm
+6. 【其他】 索尼 PS5 最新 14.42 固件发布约一周后遭破解，ElNino 越狱工具新增支持
+https://www.ithome.com/1/047/983.htm
+
+📌 说明：本日报为 RSS+关键词筛选（半自动）。
