@@ -1,0 +1,28 @@
+【一句话总览】
+AI硬件进入产品化阶段：更看重能效、供应链与落地场景。
+
+🤖 AI硬件日报｜2026-12-28（抓取 2026-12-27）
+
+🌍 全球
+1. 【其他】 PS5 homebrew unlocks DisplayPort output on the front USB-C port
+https://www.tomshardware.com/video-games/playstation/ps5-homebrew-unlocks-displayport-output-on-the-front-usb-c-port-native-payload-lets-users-add-custom-adapters-beyond-vr-headsets
+2. 【数据中心】 Asus server motherboard ditches onboard PCIe slots entirely for copper cables
+https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead
+3. 【其他】 Jailbroken PS5 and PS5 Pro run Windows 11 natively in Geekbench 7
+https://www.tomshardware.com/video-games/playstation/jailbroken-ps5-and-ps5-pro-run-windows-11-natively-in-geekbench-7-vulkan-score-of-101-048-rivals-desktop-rtx-4060
+4. 【芯片/算力】 Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades
+https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers
+5. 【其他】 Ukraine used ground drones to save four civilians from the front-line 'kill zone' on Christmas Eve
+https://www.tomshardware.com/tech-industry/drones/ukraine-used-ground-drones-to-save-four-civilians-from-the-front-line-kill-zone-on-christmas-eve-shaky-truce-period-was-used-to-get-people-to-safety
+6. 【终端/边缘】 Save up to $1,000 on RTX 50-series gaming laptops over the holidays
+https://www.tomshardware.com/laptops/gaming-laptops/save-up-to-usd1-000-on-rtx-50-series-gaming-laptops-over-the-holidays-intel-and-amd-deals-start-at-usd899-99
+
+🇨🇳 中国
+1. 【其他】 三省堂年度词是被 AI 超越的 Gyurareru
+https://www.solidot.org/story?sid=86269
+2. 【数据中心】 施乐打印机被认为能帮助抵御网络攻击而股价上涨
+https://www.solidot.org/story?sid=86267
+3. 【其他】 EZTV 被入侵，电视节目文件被替换为 Windows 恶意程序
+https://www.solidot.org/story?sid=86266
+
+📌 说明：本日报为 RSS+关键词筛选（半自动）。
