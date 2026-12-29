@@ -1,0 +1,28 @@
+【一句话总览】
+AI硬件进入产品化阶段：更看重能效、供应链与落地场景。
+
+🤖 AI硬件日报｜2026-12-29（抓取 2026-12-28）
+
+🌍 全球
+1. 【其他】 Springer Nature’s websites have been offline for days after a cyberattack
+https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack
+2. 【终端/边缘】 Unreleased Nintendo Switch 2 homebrew said to put PC games on the console
+https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly
+3. 【其他】 Seagate replaces rare $1,000 Cyberpunk 2077 SSD after YouTube backlash
+https://www.tomshardware.com/pc-components/ssds/seagate-replaces-customers-limited-edition-cyberpunk-2077-ssd-after-online-backlash-but-the-original-usd1-000-drive-was-destroyed-along-with-all-data
+4. 【其他】 Trump refuses to sign tougher AI export control bill — but will let it become law
+https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act
+5. 【其他】 Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations
+https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse
+6. 【其他】 Early Linux 7.5 benchmarks deliver up to 35% gains on AMD Strix Halo
+https://www.tomshardware.com/software/linux/early-linux-7-5-benchmarks-deliver-up-to-35-percent-gains-on-amd-strix-halo-synthetic-system-workloads-lead-while-lighter-games-see-a-3-percent-bump
+
+🇨🇳 中国
+1. 【其他】 OpenSSH 10.7 释出
+https://www.solidot.org/story?sid=86280
+2. 【其他】 微软将 AI 辅助开发的照片应用称之为 VibePhotos
+https://www.solidot.org/story?sid=86278
+3. 【数据中心】 自然网站因网络攻击下线四天
+https://www.solidot.org/story?sid=86274
+
+📌 说明：本日报为 RSS+关键词筛选（半自动）。
