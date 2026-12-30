@@ -1,0 +1,30 @@
+【一句话总览】
+AI硬件进入产品化阶段：更看重能效、供应链与落地场景。
+
+🤖 AI硬件日报｜2026-12-30（抓取 2026-12-29）
+
+🌍 全球
+1. 【数据中心】 Premium Build: Atlas’ Eyrie – building a boutique home server with consumer components
+https://www.tomshardware.com/desktops/pc-building/premium-build-atlas-eyrie-building-a-boutique-home-server-with-consumer-components
+2. 【终端/边缘】 LG teases 3.46-pound, 17-inch RTX 5060 laptop — ‘world’s lightest 17-inch Aerominum laptop with GeForce RTX 5060 graphics’ weighs less than the 14-inch Razer Blade
+https://www.tomshardware.com/laptops/gaming-laptops/lg-teases-the-worlds-lightest-3-46-pound-17-inch-rtx-5060-laptop-it-weighs-less-than-a-14-inch-razer-blade
+3. 【数据中心】 Kioxia Exceria G3 4TB SSD review: PCIe 5.0 Speed, QLC Limits
+https://www.tomshardware.com/pc-components/ssds/kioxia-exceria-g3-4tb-ssd-review
+4. 【其他】 Hobbyists run neural networks and DOOM inside 1985's Super Mario Bros. game
+https://www.tomshardware.com/software/programming/hobbyists-run-neural-networks-and-doom-inside-1985s-super-mario-bros-game-controller-only-memory-exploit-injects-code-right-into-nes-ram
+5. 【数据中心】 Silicon Power’s 4TB PCIe 4.0 SSD is now less than $0.12 cents per GB – at almost $100 off, it’s one of the best deals available for a 4TB PCIe 4.0 M.2 SSD
+https://www.tomshardware.com/pc-components/silicon-powers-4tb-pcie-4-0-ssd-is-now-less-than-usd0-12-cents-per-gb-at-almost-usd100-off-its-one-of-the-best-deals-available-for-a-4tb-pcie-4-0-m-2-ssd
+6. 【其他】 Big Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers
+https://www.tomshardware.com/tech-industry/data-centers/big-tech-offers-up-to-usd295-000-a-year-salaries-for-community-managers-to-win-over-residents-near-data-centers-anthropic-openai-and-meta-ramp-up-local-outreach-amid-over-500-bans-and-moratoriums
+
+🇨🇳 中国
+1. 【其他】 华为 MatePad Pro 13.2 2023 等平板获 HarmonyOS 7.0.0.130 升级，实装 AI 快捷栏等功能
+https://www.ithome.com/1/049/437.htm
+2. 【其他】 Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗
+https://www.solidot.org/story?sid=86291
+3. 【其他】 主流媒体的评论版面出现越来越多的 AI 生成内容
+https://www.solidot.org/story?sid=86289
+4. 【其他】 Anthropic 声称将删除从用户机器上收集的“欺诈检测”信息
+https://www.solidot.org/story?sid=86281
+
+📌 说明：本日报为 RSS+关键词筛选（半自动）。
