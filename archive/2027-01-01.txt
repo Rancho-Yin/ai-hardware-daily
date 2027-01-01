@@ -1,0 +1,34 @@
+【一句话总览】
+AI硬件进入产品化阶段：更看重能效、供应链与落地场景。
+
+🤖 AI硬件日报｜2027-01-01（抓取 2026-12-31）
+
+🌍 全球
+1. 【其他】 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain
+https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers
+2. 【其他】 Open-source Nouveau Linux driver reaches 60% of Nvidia's binary performance
+https://www.tomshardware.com/software/linux/open-source-nouveau-linux-driver-reaches-60-percent-of-nvidias-binary-performance-year-on-year-10-percent-speed-bump-is-welcome-news-for-open-source-gamers
+3. 【其他】 2026: a year in art on The Verge
+https://www.theverge.com/tech/1063368/art-2026-best
+4. 【其他】 Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool
+https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores
+5. 【芯片/算力】 Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China
+https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail
+6. 【其他】 Silver smuggling seizures surge 7X in Hong Kong
+https://www.tomshardware.com/tech-industry/semiconductors/silver-smuggling-seizures-surge-7x-in-hong-kong-semiconductor-and-electronics-industries-drive-demand-for-precious-metal
+
+🇨🇳 中国
+1. 【芯片/算力】 华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%
+https://www.ithome.com/1/050/668.htm
+2. 【其他】 英伟达 GTX 1650 显卡上演“开核”奇迹：成功解锁 RT 与 Tensor 核心，2304 核追平 RTX 2070
+https://www.ithome.com/1/050/665.htm
+3. 【其他】 SemiAnalysis：通用 DRAM 毛利率约 92%，价格腰斩仍能超 80%
+https://www.ithome.com/1/050/663.htm
+4. 【其他】 朗兰兹纲领可能已部分解决
+https://www.solidot.org/story?sid=86305
+5. 【其他】 NSA 证实 ECC、DSA 和 Diffie-Hellman 加密技术存在弱点
+https://www.solidot.org/story?sid=86304
+6. 【其他】 SpaceX 利用 Anthropic 蒸馏训练 Grok
+https://www.solidot.org/story?sid=86303
+
+📌 说明：本日报为 RSS+关键词筛选（半自动）。
