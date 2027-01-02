@@ -1,0 +1,34 @@
+【一句话总览】
+AI硬件进入产品化阶段：更看重能效、供应链与落地场景。
+
+🤖 AI硬件日报｜2027-01-02（抓取 2027-01-01）
+
+🌍 全球
+1. 【终端/边缘】 Modder builds real-life KFC Console by jamming gaming PC and fried chicken inside a 7.5L air fryer
+https://www.tomshardware.com/desktops/pc-building/modder-builds-real-life-kfc-console-gaming-pc-inside-a-7-5l-air-fryer-rtx-5050-blower-mod-keeps-fried-chicken-at-44-6c-during-30-minutes-of-cyberpunk-2077
+2. 【其他】 Google's TPUs emerge as Nvidia's chief rival in the AI race with over 25% of compute in mid-2026, report claims
+https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute
+3. 【芯片/算力】 Open-source driver supports using Nvidia and AMD GPUs with Apple M4
+https://www.tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads
+4. 【其他】 Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain
+https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein
+5. 【芯片/算力】 Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs
+https://www.tomshardware.com/pc-components/gpus/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstruction-to-nvidia-amd-and-intel-gpus-claims-up-to-30-percent-speed-lead-over-nvidia-but-only-at-native-4k
+6. 【其他】 Ethereum Foundation researcher warns crypto privacy pools with half a billion dollars are 'ticking time bombs'
+https://www.tomshardware.com/tech-industry/cyber-security/ethereum-foundation-researcher-warns-crypto-privacy-pools-with-half-a-billion-dollars-are-ticking-time-bombs-claims-pools-could-be-drained-in-days-bn254-hashing-cooked-even-burnt-to-a-crisp
+
+🇨🇳 中国
+1. 【其他】 DDR5 太贵：AMD 宣布让 AM4 再战一年，2027 继续支持并扩充入门级 CPU 产品线
+https://www.ithome.com/1/050/845.htm
+2. 【芯片/算力】 第三方开发者让苹果芯片 Mac 时隔多年重获外接显卡支持，M4 Mac mini + 英伟达 RTX PRO 6000 跑分逼近 M5 Ultra
+https://www.ithome.com/1/050/841.htm
+3. 【其他】 AI 辅助攻击 4 个月增 91 倍：网安团队满负荷，超六成从业者称缺人
+https://www.ithome.com/1/050/840.htm
+4. 【其他】 2026 年可能是程序员停止手写代码的第一年
+https://www.solidot.org/story?sid=86317
+5. 【其他】 抢先全球 99.99% 的人：距发售还有半个月，世嘉《异于天堂》实体版已流入玩家手中
+https://www.ithome.com/1/050/837.htm
+6. 【其他】 全国统一军人家属证今日启用：电子证件形式制发，线上即可申领
+https://www.ithome.com/1/050/836.htm
+
+📌 说明：本日报为 RSS+关键词筛选（半自动）。
